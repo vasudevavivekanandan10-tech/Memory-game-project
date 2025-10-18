@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧩 Memory Game</h1>
+    <div class="stats">
+      <span id="moves">Moves: 0</span>
+      <span id="timer">Time: 0s</span>
+      <span id="bestScore">Best: --</span>
+      <span id="bestTime">Fastest: --</span>
+      <button id="restartBtn">Restart 🔄</button>
+    </div>
+  </header>
+
+  <div class="game-container" id="gameBoard"></div>
+
+  <!-- Win Popup -->
+  <div class="popup" id="winPopup">
+    <div class="popup-content">
+      <h2>🎉 You Won!</h2>
+      <p id="finalMoves"></p>
+      <p id="finalTime"></p>
+      <p id="bestMoves"></p>
+      <p id="bestTimePopup"></p>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
